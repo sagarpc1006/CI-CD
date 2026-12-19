@@ -1,1 +1,1 @@
-# CICD Lab
+# CI/CD Lab
